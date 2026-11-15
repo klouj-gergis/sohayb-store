@@ -48,6 +48,13 @@
       "description": "Hand-picked from our family grove in North Sinai. Cold pressed, made from Picual olives, and 100% natural with no additives or chemicals.",
       "price": 420,
       "image": "images/product_500.png"
+    },
+    {
+      "id": 3,
+      "name": "Extra virgin Olive Oil 1000 ml",
+      "description": "Hand-picked from our family grove in North Sinai. Cold pressed, made from Picual olives, and 100% natural with no additives or chemicals.",
+      "price": 750,
+      "image": "images/product_1000.PNG"
     }
   ],
   "payment": {
